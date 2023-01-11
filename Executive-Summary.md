@@ -3,6 +3,7 @@
 
 
 Obsah: <br>
+
 Princíp aplikácie
 -	Aplikácia má tri základné fázy: Image-to-Text, Translate Text a Text-to-Speech
 
