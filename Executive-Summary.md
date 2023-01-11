@@ -2,7 +2,7 @@
 ####  _Vypracovali: Veronika Tomčová, Eliška Hozáková, Andrej Klimčík, Jakub Chládek, Ľubomír Bobuľa, Timotej Paluš_
 
 
-Obsah:
+Obsah: <br>
 Princíp aplikácie
 -	Aplikácia má tri základné fázy: Image-to-Text, Translate Text a Text-to-Speech
 
