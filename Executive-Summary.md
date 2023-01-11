@@ -1,3 +1,10 @@
 # Návrh riešenia využívajúceho umelú inteligenciu vo forme transformera RealLife Translator
 ###  _Vypracovali: Veronika Tomčová, Eliška Hozáková, Andrej Klimčík, ### Jakub Chládek, Ľubomír Bobuľa, Timotej Paluš_
 
+Obsah:
+Princíp aplikácie
+-	Aplikácia má tri základné fázy: Image-to-Text, Translate Text a Text-to-Speech
+
+![image](https://user-images.githubusercontent.com/75863086/211854499-4c74bdba-b355-4725-b07b-54ddc0fc9c69.png)
+![image](https://user-images.githubusercontent.com/75863086/211854534-dab7e779-5c43-4827-b2de-dbae24afdc65.png)
+
