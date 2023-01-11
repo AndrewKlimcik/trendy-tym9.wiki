@@ -16,4 +16,4 @@
 
 **Cieľové publikum**  <br>
 -	Momentálne sa dá aplikácia využívať ľuďmi so zrakovým obmedzením. Do budúcna pre učenie jazykov (keď sa dodá real-time aspekt a funkcie prekladania)
--	Používatelia: Mladí ľuďia a dospelí, ktorý používajú telefón
+-	Používatelia: Mladí ľudia a dospelí, ktor9 používajú telefón
