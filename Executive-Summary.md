@@ -1,5 +1,5 @@
 # Návrh riešenia využívajúceho umelú inteligenciu vo forme transformera RealLife Translator
-###  _Vypracovali: Veronika Tomčová, Eliška Hozáková, Andrej Klimčík, ### Jakub Chládek, Ľubomír Bobuľa, Timotej Paluš_
+####  _Vypracovali: Veronika Tomčová, Eliška Hozáková, Andrej Klimčík, Jakub Chládek, Ľubomír Bobuľa, Timotej Paluš_
 
 Obsah:
 Princíp aplikácie
